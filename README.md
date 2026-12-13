@@ -9,4 +9,4 @@ Words and photos are licensed CC BY-NC 4.0; see the [licence details](https://gi
 
 ## Checks
 
-GitHub Actions run on every push and pull request to `main`, and weekly: CodeQL scans the workflows, and lychee checks every link and image (`.lycheeignore` lists the patterns it skips). Dependabot keeps the pinned actions current.
+GitHub Actions run on every push and pull request to `main`, and weekly: CodeQL scans the workflows, and lychee checks every link and image. Dependabot keeps the pinned actions current.
