@@ -1,0 +1,3 @@
+# Not links, so lychee skips them (one regular expression per line)
+# The bare host of a <link rel="preconnect">: a hint to the browser, not a page
+^https://fonts\.googleapis\.com/?$
