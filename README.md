@@ -1,11 +1,17 @@
 # furtiveloki.github.io
 
-Personal site for Furtive Loki. The home page introduces me and links to my write-ups.
+Personal site for Furtive Loki, live at <https://furtiveloki.dev/>. The home page introduces me and links to my write-ups, code and videos.
 
 - Home page (`/`): this repository.
 - GitHub Universe 2026 write-up (`/universe-2026/`): [furtiveloki/universe-2026](https://github.com/furtiveloki/universe-2026).
 
 Words and photos are licensed CC BY-NC 4.0; see the [licence details](https://github.com/furtiveloki/universe-2026/blob/main/LICENSE.md).
+
+## Updating the home page
+
+- **New article:** add a card at the top of the Writing section in `index.html`.
+- **New project:** add it once it's released, isn't a fork and meets the [engineering standards](https://github.com/furtiveloki/engineering-standards).
+- **Social preview:** `img/social.jpg` is a 1200×630 screenshot of the top of the page. Retake it when that part changes.
 
 ## Checks
 
