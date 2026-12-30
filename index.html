@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Furtive Loki</title>
-<meta name="claude:search" content="Personal home page of Stephen, known online as Furtive Loki, a UK software engineer and community lead. It gathers his write-ups, open source plugins and scripts, and videos. The top shows a glowing fox emblem above a row of keys that jump to each project and section, in near-black, violet and cyan, and each article card uses that article's own pink or mint.">
+<meta name="claude:search" content="Personal home page of Stephen, known online as Furtive Loki, a UK software engineer and community lead. It gathers his write-ups, open source plugins and scripts, and videos. The top shows a pad of glowing keys that jump to each project and section, with a small fox emblem by the name, in near-black, violet and cyan, and each article card uses that article's own pink or mint.">
 <meta name="description" content="Stephen, also known as Furtive Loki: open source plugins for Logitech MX and Loupedeck devices, write-ups from developer events, and videos.">
 <link rel="canonical" href="https://furtiveloki.dev/">
 <meta name="theme-color" content="#16131a">
@@ -16,7 +16,7 @@
 <meta property="og:description" content="Open source plugins for Logitech MX and Loupedeck devices, write-ups from developer events, and videos.">
 <meta property="og:url" content="https://furtiveloki.dev/">
 <meta property="og:image" content="https://furtiveloki.dev/img/social.jpg">
-<meta property="og:image:alt" content="The Furtive Loki fox emblem, glowing cyan and violet, beside the words: I build plugins for the keys on your desk">
+<meta property="og:image:alt" content="A pad of keys lit in cyan and violet, beside the words: I build plugins for the keys on your desk">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,34 +43,27 @@ h3{font-size:clamp(22px,2.3vw,28px);line-height:1.15;margin:0}
 <body>
 
 <style>
-header{position:relative;overflow:hidden;background:#16131a}
-.fox{position:absolute;right:max(0px,calc(50vw - 760px));top:0;height:100%;width:auto;aspect-ratio:1;object-fit:cover;mix-blend-mode:lighten;-webkit-mask:linear-gradient(90deg,#0000,#000 17%);mask:linear-gradient(90deg,#0000,#000 17%)}
-header .w{position:relative}
+header{background:radial-gradient(36% 60% at 62% 74%,#1fa9ff66,#0000),radial-gradient(44% 80% at 88% 42%,#8a3df5a6,#0000),#16131a}
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding-block:14px}
-nav a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:500;text-shadow:0 1px 6px #16131a}
+nav a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:500}
 nav a:hover{text-decoration:underline}
-nav .name{font-weight:800;font-size:19px;margin-right:auto}
-.hero{max-width:590px;padding-block:clamp(48px,8vw,112px) clamp(56px,9vw,124px)}
-.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.03;margin:0 0 18px}
+nav .name{font-weight:800;font-size:20px;gap:12px;margin-right:auto}
+nav .name img{width:60px;height:60px;border-radius:50%}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(44px,7vw,92px)}
+.hero h1{font-size:clamp(36px,5vw,60px);line-height:1.04;margin:0 0 18px;letter-spacing:-.01em}
 .hero p{margin:0 0 26px;color:#ddd5f0;max-width:48ch;font-size:18px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btns .go+.go{background:var(--violet);color:#fff}.btns .go+.go:hover{background:#7a5cf0}
-.keys{background:linear-gradient(90deg,#141b52,#3a1f9c 55%,#7a2fc4);padding-block:18px}
-.pad{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
-.pad a{min-height:118px;padding:12px 6px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-align:center;text-decoration:none;font-size:14.5px;line-height:1.15;font-weight:700;color:#fff;background:#16131a;box-shadow:inset 0 1px 0 #fff4,inset 0 -4px 0 #0008,0 4px 10px #0006;transition:transform .12s}
+.pad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,14px)}
+.pad a{min-height:128px;padding:12px 6px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;text-decoration:none;font-size:14px;line-height:1.15;font-weight:700;color:#fff;background:#16131a;box-shadow:inset 0 1px 0 #fff4,inset 0 -4px 0 #0008,0 6px 16px #0007;transition:transform .12s}
 .pad a:hover{transform:translateY(-3px);color:var(--cyan)}.pad a:active{transform:translateY(2px)}
 .pad img,.pad svg{width:42px;height:42px;flex:none}.pad img{border-radius:10px;background:#fff}.pad svg{color:var(--cyan);padding:3px}.pad .kp svg{color:var(--pink)}.pad .km svg{color:var(--mint)}
-@media(max-width:900px){.pad{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.pad a{font-size:13px;min-height:104px}}
-@media(min-width:1520px){.fox{-webkit-mask:linear-gradient(90deg,#0000,#000 17% 78%,#0000);mask:linear-gradient(90deg,#0000,#000 17% 78%,#0000)}}
-@media(max-width:1180px){.hero{max-width:44%}.hero h1{font-size:clamp(34px,4.6vw,54px)}}
-@media(max-width:900px){.fox{right:auto;left:calc(50% - min(50vw,260px));top:96px;width:min(100vw,520px);height:auto;-webkit-mask:linear-gradient(#0000,#000 9%,#000 80%,#0000);mask:linear-gradient(#0000,#000 9%,#000 80%,#0000)}nav{gap:0 18px}nav .name{flex-basis:100%}.hero{max-width:none;padding-top:calc(min(100vw,520px) - 22px);padding-bottom:40px}.hero h1{font-size:clamp(36px,10vw,52px)}}
-@media(min-width:521px) and (max-width:900px){.fox{-webkit-mask:radial-gradient(closest-side,#000 78%,#0000);mask:radial-gradient(closest-side,#000 78%,#0000)}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.pad a{font-size:13px;min-height:104px}nav{gap:0 18px}nav .name{flex-basis:100%}}
 </style>
 <header id="top">
- <img class="fox" src="img/fox.jpg" alt="">
  <div class="w">
   <nav aria-label="Main">
-   <a class="name" href="#top">Furtive Loki</a>
+   <a class="name" href="#top"><img src="img/icon.png" alt="">Furtive Loki</a>
    <a href="#writing">Writing</a><a href="#code">Code</a><a href="#videos">Videos</a><a href="#about">About</a>
   </nav>
   <div class="hero">
@@ -79,10 +72,6 @@ nav .name{font-weight:800;font-size:19px;margin-right:auto}
     <p>I'm Stephen. I make open source tools for Logitech MX and Loupedeck devices and for streaming, and write up what I learn from the developer community.</p>
     <div class="btns"><a class="go" href="#writing">Read the write-ups</a><a class="go" href="#code">Browse the code</a></div>
    </div>
-  </div>
- </div>
-</header>
-<div class="keys"><div class="w">
    <div class="pad" role="group" aria-label="Shortcuts, laid out like keys on a control pad">
     <a href="#streaming-assistant"><img src="img/streaming-assistant.png" alt="">Streaming Assistant</a>
     <a href="#xkcd-viewer"><img src="img/xkcd-viewer.png" alt="">xkcd viewer</a>
@@ -93,7 +82,10 @@ nav .name{font-weight:800;font-size:19px;margin-right:auto}
     <a class="km" href="https://furtiveloki.dev/universe-2026/logitech/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg>MX photo diary</a>
     <a href="#videos"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Videos</a>
    </div>
-</div></div>
+  </div>
+ </div>
+</header>
+
 
 <style>
 #writing{background:#21155a}

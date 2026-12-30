@@ -12,7 +12,7 @@ Words and photos are licensed CC BY-NC 4.0; see the [licence details](https://gi
 - **New article:** add a card at the top of the Writing section in `index.html`, in the article's own main colour.
 - **New project:** add it once it's released, isn't a fork and meets the [engineering standards](https://github.com/furtiveloki/engineering-standards).
 - **Social preview:** `img/social.jpg` is a 1200×630 screenshot of the top of the page. Retake it when that part changes.
-- **Colours:** near-black, violet and cyan, taken from the fox logo (`img/fox.jpg`). The dark background, Mona Sans type, rounded corners and pill buttons match the articles.
+- **Colours:** near-black, violet and cyan, taken from the fox logo (`img/icon.png`). The dark background, Mona Sans type, rounded corners and pill buttons match the articles.
 
 ## Checks
 
